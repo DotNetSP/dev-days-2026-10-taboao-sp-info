@@ -12,7 +12,7 @@ Organizador: **Elton Bordim (Microsoft MVP)**
 
 Número de participantes: **?? pessoas**
 
-Conteúdos (slides + exercício) utilizados durante o evento: **???????????????????? https://github.com/DotNetSP/vs-code-dev-days-2025-09**
+Conteúdos (slides + exercício) utilizados durante o evento: **https://github.com/DotNetSP/dev-days-2026-10-taboao-sp**
 
 ---
 
@@ -25,7 +25,6 @@ Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações
 Divulgação em redes sociais: [**LinkedIn**](https://www.linkedin.com/posts/elton-bordim_vscodedevdays-unifecaf-mvpbuzz-activity-7370884784887197696-IjUd)
 
 Local: **UniFECAF - Rua Avenida Vida Nova, 166 - Jardim Maria Rosa - Taboão da Serra-SP - CEP: 06764-045**
-
 
 ---
 
