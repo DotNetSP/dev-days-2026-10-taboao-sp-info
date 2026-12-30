@@ -10,7 +10,7 @@ Palestrantes/Instrutores:
 
 Organizador: **Elton Bordim (Microsoft MVP)**
 
-Número de participantes: **?? pessoas**
+Número de participantes: **30 pessoas (estimativa)**
 
 Conteúdos (slides + exercício) utilizados durante o evento: **https://github.com/DotNetSP/dev-days-2026-10-taboao-sp**
 
