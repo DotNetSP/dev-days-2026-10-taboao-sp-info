@@ -18,6 +18,9 @@ Conteúdos (slides + exercício) utilizados durante o evento: **https://github.c
 
 ?????
 
+1- APP
+2- CLI
+
 ---
 
 Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações.
