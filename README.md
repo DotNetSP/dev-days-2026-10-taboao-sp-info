@@ -35,3 +35,7 @@ Divulgação em redes sociais: [**LinkedIn 1**](https://www.linkedin.com/posts/e
 Local: **UniFECAF - Rua Avenida Vida Nova, 166 - Jardim Maria Rosa - Taboão da Serra-SP - CEP: 06764-045**
 
 Um feedback sobre o evento: [**Feedback LinkedIn**](https://www.linkedin.com/posts/alexandre-ferreira-de-araujo-144b4124a_githubcopilot-devdays-unifecaf-share-7517362048662589440-3A6g/)
+
+---
+
+![Dev Days - parte 2](img/devdays-pt2-01.jpeg)
