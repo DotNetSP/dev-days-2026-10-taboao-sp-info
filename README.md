@@ -38,6 +38,32 @@ Um feedback sobre o evento: [**Feedback LinkedIn**](https://www.linkedin.com/pos
 
 ---
 
+![Dev Days - parte 1 - 1](img/devdays-pt1-08.jpeg)
+
+![Dev Days - parte 1 - 2](img/devdays-pt1-08.jpeg)
+
+![Dev Days - parte 1 - 3](img/devdays-pt1-08.jpeg)
+
+![Dev Days - parte 1 - 4](img/devdays-pt1-08.jpeg)
+
+![Dev Days - parte 1 - 5](img/devdays-pt1-08.jpeg)
+
+![Dev Days - parte 1 - 6](img/devdays-pt1-08.jpeg)
+
+
+
+
+10
+
+16
+
+
+4
+
+3
+
+1
+
 ![Coffee Break 1](img/devdays-pt2-02.jpeg)
 
 ![Coffee Break 2](img/devdays-pt2-03.jpeg)
@@ -46,8 +72,8 @@ Um feedback sobre o evento: [**Feedback LinkedIn**](https://www.linkedin.com/pos
 
 ![Dev Days - parte 2 - 1](img/devdays-pt2-01.jpeg)
 
-![Dev Days - parte 2 - 2](img/devdays-pt2-05.jpeg)
 
+![Dev Days - parte 2 - 2](img/devdays-pt2-05.jpeg)
 ![Dev Days - parte 2 - 3](img/devdays-pt2-07.jpeg)
 
 ![Dev Days - parte 2 - 4](img/devdays-pt2-19.jpeg)
