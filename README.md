@@ -16,22 +16,15 @@ Conteúdos (slides + exercício) utilizados durante o evento: **https://github.c
 
 ---
 
-?????
-
-GitHub Copi
-2- CLI
-
-
-
 Apresentações que aconteceram durante o evento:
 
-_# Desenvolvimento baseado no uso de IA com GitHub Copilot App: visão geral + exemplo prático_
+_# Desenvolvimento baseado no uso de IA com GitHub Copilot app: visão geral + exemplo prático_
 
-Tecnologias e tópicos abordados: **Visual Studio Code, GitHub Copilot, Agents, IAs Generativas, LLMs...**
+Tecnologias e tópicos abordados: **Visual Studio Code, GitHub Copilot, GitHub Copilot app, GitHub, Git, GitHub Pages, Agents, Inteligência Artificial, LLMs...**
 
-_# Entendendo o que é MCP (Model Context Protocol)_
+_# Desenvolvendo baseado em IA e na linha de comando com GitHub Copilot CLI: visão geral + exemplo prático_
 
-Tecnologias e tópicos abordados: **Inteligência Artificial, LLMs, MCP, GitHub Copilot, Visual Studio Code, Docker, Docker MCP Catalog, .NET, ASP.NET Core, C#, Java, Node.js, Python, OpenAI, Linux...**
+Tecnologias e tópicos abordados: **Visual Studio Code, GitHub Copilot, GitHub Copilot CLI, GitHub, Git, GitHub Pages, Agents, Inteligência Artificial, LLMs, Node.js, npm...**
 
 ---
 
