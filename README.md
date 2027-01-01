@@ -67,3 +67,5 @@ Um feedback sobre o evento: [**Feedback LinkedIn**](https://www.linkedin.com/pos
 ![Dev Days - parte 2 - 5](img/devdays-pt2-22.jpeg)
 
 ![Dev Days - parte 2 - 6](img/devdays-pt2-33.jpeg)
+
+![Banner do evento](img/banner.jpeg)
