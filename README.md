@@ -42,4 +42,16 @@ Um feedback sobre o evento: [**Feedback LinkedIn**](https://www.linkedin.com/pos
 
 ![Coffee Break 2](img/devdays-pt2-03.jpeg)
 
+![Coffee Break 3](img/devdays-pt2-23.jpeg)
+
 ![Dev Days - parte 2 - 1](img/devdays-pt2-01.jpeg)
+
+![Dev Days - parte 2 - 2](img/devdays-pt2-05.jpeg)
+
+![Dev Days - parte 2 - 3](img/devdays-pt2-07.jpeg)
+
+![Dev Days - parte 2 - 4](img/devdays-pt2-19.jpeg)
+
+![Dev Days - parte 2 - 5](img/devdays-pt2-22.jpeg)
+
+![Dev Days - parte 2 - 6](img/devdays-pt2-33.jpeg)
